@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ERP empresarial integrado — Plataforma web e aplicativo mobile</title>
+  <meta name="description" content="Plataforma de gestão empresarial integrada: financeiro, CRM, operação, RH, estoque e frota, com aplicativo para equipes em campo.">
+  <meta property="og:title" content="ERP empresarial integrado">
+  <meta property="og:description" content="Toda a operação em um único ambiente, com plataforma web e aplicativo mobile.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235b4cf5'/%3E%3Cpath d='M9 9h6v6H9zm8 0h6v6h-6zM9 17h6v6H9zm8 0h6v6h-6z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#topo"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>ERP Integrado</a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#modulos">Módulos</a>
+      <a href="#app">Aplicativo</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#cronograma">Cronograma</a>
+      <a href="#investimento">Investimento</a>
+      <a href="#experiencia">Experiência</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme" class="icon-btn" type="button" aria-label="Alternar tema claro e escuro">◐</button>
+      <a class="btn btn-dark btn-sm" href="#contato">Vamos conversar</a>
+      <button id="burger" class="icon-btn burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+  <section class="hero">
+    <div class="wrap center">
+      <span class="pill">Plataforma web + aplicativo mobile</span>
+      <h1>Toda a sua operação<br>em uma única plataforma</h1>
+      <p class="lead">Mais que um ERP: gestão empresarial integrada, construída para as particularidades da sua operação e preparada para crescer com a empresa.</p>
+      <div class="actions">
+        <a class="btn btn-dark" href="#contato">Agendar conversa inicial</a>
+        <a class="btn btn-light" href="#modulos">Conhecer os módulos</a>
+      </div>
+
+      <figure class="dash reveal">
+        <div class="dash-ui" role="img" aria-label="Exemplo ilustrativo do dashboard gerencial com faturamento, contas, ordens de serviço e equipes">
+          <aside>
+            <b>ERP Integrado</b>
+            <span class="on">Dashboard</span><span>Financeiro</span><span>Ordens de serviço</span><span>CRM</span><span>Equipes</span><span>Estoque</span><span>Frota</span>
+          </aside>
+          <div class="dash-main">
+            <div class="kpis">
+              <div><small>Faturamento</small><strong>R$ 184,2 mil</strong><em>+12,4%</em></div>
+              <div><small>A receber</small><strong>R$ 46,8 mil</strong><em>18 títulos</em></div>
+              <div><small>A pagar</small><strong>R$ 29,1 mil</strong><em>11 títulos</em></div>
+              <div><small>Ordens abertas</small><strong>37</strong><em>9 hoje</em></div>
+            </div>
+            <div class="panels">
+              <div class="panel">
+                <small>Fluxo financeiro</small>
+                <svg viewBox="0 0 400 140" preserveAspectRatio="none">
+                  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b4cf5" stop-opacity=".28"/><stop offset="1" stop-color="#5b4cf5" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0 110 L50 92 L100 98 L150 66 L200 74 L250 44 L300 56 L350 28 L400 34 L400 140 L0 140Z" fill="url(#g)"/>
+                  <path class="line" d="M0 110 L50 92 L100 98 L150 66 L200 74 L250 44 L300 56 L350 28 L400 34" fill="none" stroke="#5b4cf5" stroke-width="2.5"/>
+                  <path d="M0 122 L50 116 L100 108 L150 112 L200 98 L250 102 L300 90 L350 94 L400 82" fill="none" stroke="#22b8cf" stroke-width="2" stroke-dasharray="5 5"/>
+                </svg>
+              </div>
+              <div class="panel">
+                <small>Ordens de serviço</small>
+                <ul class="os">
+                  <li><span>Concluídas</span><i style="--w:78%"></i></li>
+                  <li><span>Em campo</span><i style="--w:46%"></i></li>
+                  <li><span>Agendadas</span><i style="--w:62%"></i></li>
+                  <li><span>Pendentes</span><i style="--w:18%"></i></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Ilustração conceitual com dados fictícios.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap center">
+      <p>Base tecnológica</p>
+      <ul class="logos"><li>Laravel</li><li>Filament</li><li>PostgreSQL</li><li>Redis</li><li>React Native</li><li>Docker</li><li>QuickBooks API</li></ul>
+    </div>
+  </section>
+
+  <section id="plataforma">
+    <div class="wrap">
+      <header class="head">
+        <span class="eyebrow">A plataforma</span>
+        <h2>Fim das informações espalhadas</h2>
+        <p>Arquitetura modular e multiempresa: várias empresas na mesma plataforma, com dados, usuários e permissões isolados.</p>
+      </header>
+      <div class="grid g3">
+        <article class="card reveal"><h3>Multiempresa</h3><p>Arquitetura multi-tenant, com isolamento de dados por empresa.</p></article>
+        <article class="card reveal"><h3>Bilíngue</h3><p>Interface em português e inglês.</p></article>
+        <article class="card reveal"><h3>Permissões granulares</h3><p>Autenticação e controle preciso do que cada pessoa pode ver e fazer.</p></article>
+        <article class="card reveal"><h3>Usuários e departamentos</h3><p>Gestão de usuários, departamentos e níveis de acesso.</p></article>
+        <article class="card reveal"><h3>Auditoria</h3><p>Histórico completo das atividades realizadas no sistema.</p></article>
+        <article class="card reveal"><h3>APIs estruturadas</h3><p>Comunicação organizada com serviços externos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modulos" class="alt">
+    <div class="wrap">
+      <header class="head">
+        <span class="eyebrow">Módulos</span>
+        <h2>Tudo o que a gestão precisa, conectado</h2>
+        <p>Módulos integrados, respeitando os processos e necessidades específicas da operação.</p>
+      </header>
+      <div class="grid g3">
+        <article class="card module reveal"><span class="ico">$</span><h3>Financeiro</h3><ul><li>Contas a pagar e receber</li><li>Fluxo de caixa e centros de custo</li><li>Gestão de cobranças</li><li>Conciliação financeira</li><li>Integração com QuickBooks Online</li></ul></article>
+        <article class="card module reveal"><span class="ico">▤</span><h3>Administrativo</h3><ul><li>Clientes, propriedades e fornecedores</li><li>Gestão de contratos</li><li>Documentos centralizados</li></ul></article>
+        <article class="card module reveal"><span class="ico">⌖</span><h3>Operacional e logística</h3><ul><li>Agendamento e distribuição de ordens de serviço</li><li>Acompanhamento de equipes externas</li><li>Registro fotográfico dos serviços</li><li>Indicadores de qualidade e produtividade</li><li>Roteirização</li></ul></article>
+        <article class="card module reveal"><span class="ico">↗</span><h3>Comercial (CRM)</h3><ul><li>Pipeline de vendas</li><li>Gestão de oportunidades</li><li>Criação e envio de orçamentos</li><li>Histórico de interações</li></ul></article>
+        <article class="card module reveal"><span class="ico">☺</span><h3>Recursos humanos</h3><ul><li>Acompanhamento de produtividade</li><li>Regras de comissionamento</li><li>Indicadores de desempenho das equipes</li></ul></article>
+        <article class="card module reveal"><span class="ico">▦</span><h3>Estoque e frota</h3><ul><li>Insumos e equipamentos</li><li>Gestão de veículos</li><li>Histórico de manutenção</li><li>Custos e movimentações</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <div class="wrap split">
+      <header class="head left">
+        <span class="eyebrow">Dashboard gerencial</span>
+        <h2>Decisões sem caçar planilhas</h2>
+        <p>Indicadores financeiros, comerciais e operacionais reunidos, apresentados de forma visual e organizada.</p>
+      </header>
+      <ul class="checks reveal">
+        <li>Faturamento, despesas e fluxo financeiro</li>
+        <li>Contas a pagar e receber</li>
+        <li>Desempenho comercial</li>
+        <li>Produtividade das equipes</li>
+        <li>Ordens de serviço e seus status</li>
+        <li>Indicadores de estoque e frota</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="app" class="alt">
+    <div class="wrap split">
+      <div>
+        <header class="head left">
+          <span class="eyebrow">Aplicativo mobile</span>
+          <h2>Feito para quem está em campo</h2>
+          <p>Aplicativo integrado ao ERP, simples e prático para a rotina dos técnicos. Também serão avaliadas estratégias para funcionar com conectividade limitada.</p>
+        </header>
+        <ul class="checks">
+          <li>Agendas e atendimentos</li>
+          <li>Consulta de ordens de serviço</li>
+          <li>Check-in e check-out com geolocalização</li>
+          <li>Fotos dos serviços executados</li>
+          <li>Andamento das atividades</li>
+          <li>Observações e conclusão do atendimento</li>
+        </ul>
+      </div>
+      <div class="phone reveal" role="img" aria-label="Exemplo ilustrativo da agenda no aplicativo">
+        <div class="screen">
+          <small>Hoje</small>
+          <strong>Minha agenda</strong>
+          <div class="job done"><b>08:00 · Manutenção</b><span>Concluído</span></div>
+          <div class="job now"><b>10:30 · Instalação</b><span>Check-in realizado</span></div>
+          <div class="job"><b>14:00 · Vistoria</b><span>Agendado</span></div>
+          <div class="job"><b>16:30 · Reparo</b><span>Agendado</span></div>
+          <div class="fake-btn">Registrar fotos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologia">
+    <div class="wrap">
+      <header class="head">
+        <span class="eyebrow">Tecnologia e arquitetura</span>
+        <h2>Tecnologias consolidadas</h2>
+        <p>Foco em segurança, desempenho, manutenção e escalabilidade. Os módulos evoluem de forma independente, mantendo a integridade das informações.</p>
+      </header>
+      <div class="grid g4 stack">
+        <div class="card reveal"><small>Backend</small><h3>PHP + Laravel</h3></div>
+        <div class="card reveal"><small>Administração</small><h3>Filament + Livewire</h3></div>
+        <div class="card reveal"><small>Frontend</small><h3>Web moderna, conforme o módulo</h3></div>
+        <div class="card reveal"><small>Banco de dados</small><h3>PostgreSQL</h3></div>
+        <div class="card reveal"><small>Filas e cache</small><h3>Redis + Horizon</h3></div>
+        <div class="card reveal"><small>Mobile</small><h3>React Native</h3></div>
+        <div class="card reveal"><small>Integrações</small><h3>REST + OpenAPI</h3></div>
+        <div class="card reveal"><small>Infraestrutura</small><h3>Docker + Linux</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cronograma" class="alt">
+    <div class="wrap narrow">
+      <header class="head">
+        <span class="eyebrow">Metodologia</span>
+        <h2>Entregas incrementais, validadas com vocês</h2>
+        <p>Estimativa inicial de <b>3 a 6 meses</b> para desenvolvimento e primeiras entregas funcionais. O cronograma definitivo vem após o levantamento técnico.</p>
+      </header>
+      <ol class="timeline">
+        <li class="reveal"><h3>Descoberta e arquitetura</h3><p>Levantamento de processos, requisitos, modelagem do banco de dados e protótipos.</p></li>
+        <li class="reveal"><h3>Fundação do ERP</h3><p>Multiempresa, autenticação, permissões, internacionalização e estrutura administrativa.</p></li>
+        <li class="reveal"><h3>Gestão administrativa e CRM</h3><p>Cadastros, contratos, documentos, clientes e pipeline comercial.</p></li>
+        <li class="reveal"><h3>Operação e logística</h3><p>Ordens de serviço, agendamento, distribuição e acompanhamento das equipes.</p></li>
+        <li class="reveal"><h3>Financeiro, estoque e frota</h3><p>Controles financeiros, integração com QuickBooks e recursos operacionais.</p></li>
+        <li class="reveal"><h3>Dashboard e indicadores</h3><p>Consolidação das informações e painéis gerenciais.</p></li>
+        <li class="reveal"><h3>Aplicativo mobile e homologação</h3><p>Desenvolvimento e integração do app, testes, documentação e implantação.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="investimento">
+    <div class="wrap narrow-l">
+      <header class="head">
+        <span class="eyebrow">Investimento</span>
+        <h2>Duas formas de contratar</h2>
+        <p>Escolha como organizar o investimento e a evolução da plataforma.</p>
+      </header>
+      <div class="grid g2 plans">
+        <article class="plan featured reveal">
+          <span class="badge">Recomendada</span>
+          <h3>Parceria contínua</h3>
+          <p>Desenvolvimento e evolução tecnológica em ciclos, com prioridades alinhadas.</p>
+          <div class="price">R$ 5.000 <small>/mês</small></div>
+          <a class="btn btn-white" href="#contato">Quero a parceria</a>
+          <ul class="checks">
+            <li>Planejamento e arquitetura</li>
+            <li>Desenvolvimento Full Stack</li>
+            <li>UX/UI Design</li>
+            <li>Aplicativo mobile</li>
+            <li>Integrações externas</li>
+            <li>Correções e melhorias evolutivas</li>
+            <li>Acompanhamento técnico e suporte</li>
+            <li>Evolução gradual dos módulos</li>
+          </ul>
+        </article>
+        <article class="plan reveal">
+          <h3>Por projeto</h3>
+          <p>Escopo definido, entregas por etapas e pagamentos vinculados aos marcos.</p>
+          <div class="price">R$ 20.000</div>
+          <a class="btn btn-dark" href="#contato">Quero por projeto</a>
+          <ul class="checks">
+            <li>Desenvolvimento do escopo contratado</li>
+            <li>Validação e homologação</li>
+            <li>Entrega dos componentes definidos</li>
+            <li>Entrada + parcelas por etapa</li>
+          </ul>
+          <p class="note">Após a entrega, novas funcionalidades, melhorias, suporte contínuo e manutenção evolutiva são tratados separadamente.</p>
+        </article>
+      </div>
+      <p class="fine">Hospedagem, domínio, serviços de terceiros e publicação nas lojas de aplicativos ficam por conta do contratante.</p>
+    </div>
+  </section>
+
+  <section id="experiencia" class="alt">
+    <div class="wrap">
+      <header class="head">
+        <span class="eyebrow">Experiência prática</span>
+        <h2>Um projeto muito próximo deste</h2>
+        <p>Sistema de gestão para uma oficina automotiva na Califórnia (EUA), com interface em <b>oito idiomas</b> e integração com diferentes APIs externas.</p>
+      </header>
+      <div class="case">
+        <h3>Case: ShopERP, gestão de oficina automotiva</h3>
+        <p>Telas do sistema em ambiente de demonstração. Clique para ampliar.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot reveal">
+          <a href="img/quadro.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Quadro de ordens"><img src="img/quadro.png" width="1684" height="1159" loading="lazy" alt="Tela Quadro de ordens do ShopERP, com dados de demonstração"></a>
+          <figcaption><b>Quadro de ordens</b>Etapa de cada ordem aberta, com arrastar e soltar.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <a href="img/patio.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Pátio"><img src="img/patio.png" width="1690" height="969" loading="lazy" alt="Tela Pátio do ShopERP, com dados de demonstração"></a>
+          <figcaption><b>Pátio</b>Todos os veículos na oficina, com placa, situação e tempo de permanência.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <a href="img/agendamentos.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Agendamentos"><img src="img/agendamentos.png" width="1696" height="983" loading="lazy" alt="Tela Agendamentos do ShopERP, com dados de demonstração"></a>
+          <figcaption><b>Agendamentos</b>Agenda semanal com confirmação de atendimentos.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <a href="img/bi.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Business intelligence"><img src="img/bi.png" width="1687" height="1257" loading="lazy" alt="Tela Business intelligence do ShopERP, com dados de demonstração"></a>
+          <figcaption><b>Business intelligence</b>Indicadores comparados ao período anterior, no tema escuro.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <a href="img/perfis.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Perfis de acesso"><img src="img/perfis.png" width="1701" height="709" loading="lazy" alt="Tela Perfis de acesso do ShopERP, com dados de demonstração"></a>
+          <figcaption><b>Perfis de acesso</b>Permissões por função: administrador, atendente, financeiro e mecânico.</figcaption>
+        </figure>
+      </div>
+      <div class="grid g4">
+        <article class="card reveal"><h3>Shopmonkey</h3><p>Integração com o sistema usado anteriormente, aproveitando as informações.</p></article>
+        <article class="card reveal"><h3>Fornecedores</h3><p>APIs para consulta de valores de peças.</p></article>
+        <article class="card reveal"><h3>Centralização</h3><p>Informações e processos operacionais em uma única plataforma.</p></article>
+        <article class="card reveal"><h3>Sob medida</h3><p>Interfaces administrativas e funcionalidades específicas da operação.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap narrow">
+      <header class="head"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></header>
+      <details><summary>O aplicativo será publicado para Android e iOS?</summary><p>Isso será confirmado na conversa inicial, pois cada plataforma tem requisitos e custos específicos.</p></details>
+      <details><summary>O que não está incluído no investimento?</summary><p>Hospedagem, domínio, serviços de terceiros e publicação nas lojas de aplicativos são de responsabilidade do contratante.</p></details>
+      <details><summary>Haverá contrato?</summary><p>Sim. Ele estabelece responsabilidades, escopo, cronograma, pagamento, propriedade intelectual, suporte e critérios de homologação.</p></details>
+      <details><summary>Em quanto tempo vejo resultados?</summary><p>As entregas são incrementais. A estimativa inicial é de 3 a 6 meses para o desenvolvimento e as primeiras entregas funcionais, conforme prioridades e complexidade.</p></details>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>Vamos conversar sobre a sua operação?</h2>
+        <p>O primeiro passo é entender os maiores desafios atuais e definir quais módulos têm prioridade. Uma parceria de longo prazo, com transparência, organização e responsabilidade sobre as entregas.</p>
+        <div class="actions" id="contacts"><span class="reply">Responda esta proposta para agendar a conversa inicial.</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Proposta de desenvolvimento e parceria tecnológica · ERP empresarial integrado</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
