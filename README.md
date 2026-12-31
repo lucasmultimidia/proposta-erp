@@ -16,6 +16,6 @@ python3 -m http.server 8000 -d site
 
 ## Contato
 
-Preencha `whatsapp` e/ou `email` no começo de `site/script.js`.
+Os botões apontam para o WhatsApp em `site/index.html` (links `wa.me`).
 
 O site publicado é público, inclusive os valores da proposta.
